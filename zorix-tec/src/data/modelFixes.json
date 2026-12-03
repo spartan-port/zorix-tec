@@ -1,0 +1,30 @@
+{
+  "enabled": true,
+  "comment": "Small runtime nudges so every room is reachable on foot. They do NOT edit the .blend/.glb. Set enabled=false (or fix the objects in Blender) to see the original layout. dx/dz are metres; z is negative towards the back of the apartment.",
+  "fixes": [
+    {
+      "pattern": "^MBR_plant_",
+      "dx": 0,
+      "dz": -0.95,
+      "reason": "Plant stood in front of the master-bedroom door and the dressing-area door."
+    },
+    {
+      "pattern": "^B2_(bed|ns1|ns2|rug)",
+      "dx": 0.45,
+      "dz": 0,
+      "reason": "Bed and wardrobe left an 18 cm gap, sealing the door pocket of Bedroom 2."
+    },
+    {
+      "pattern": "^B2_plant_",
+      "dx": 0.2,
+      "dz": 0,
+      "reason": "Keeps the plant clear of the moved bedside table."
+    },
+    {
+      "pattern": "^BALM_lantern$",
+      "dx": 0,
+      "dz": 0.457,
+      "reason": "Balcony lantern floated in mid-air beside its table; re-seated on the table top."
+    }
+  ]
+}
